@@ -1,5 +1,7 @@
 # A unified dynamical framework for multi-forcing residual circulation in semi-enclosed basins
 
+_Torres-Córdoba, J. Álvarez-Silva, Ó, & Valle-Levinson, A. (2026). A unified dynamical framework for multi-forcing residual circulation in semi-enclosed basins? XXX. https://doi.org/XXXXX_
+
 ## Overview
 This repository contains the implementation of a unified dynamical framework for analyzing and visualizing residual circulation in semi-enclosed basins under multiple forcing mechanisms.
 
