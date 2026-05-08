@@ -1,6 +1,6 @@
 # A unified dynamical framework for multi-forcing residual circulation in semi-enclosed basins
 
-_Torres-Córdoba, J. Álvarez-Silva, Ó, & Valle-Levinson, A. (2026). A unified dynamical framework for multi-forcing residual circulation in semi-enclosed basins? XXX. https://doi.org/XXXXX_
+_Torres-Córdoba, J. Álvarez-Silva, Ó, & Valle-Levinson, A. (2026). A unified dynamical framework for multi-forcing residual circulation in semi-enclosed basins XXX. https://doi.org/XXXXX_
 
 ## Abstract
 <p align="justify">
@@ -40,133 +40,24 @@ $$\hat{F_i}=\frac{F_i}{F_{wind}+F_{dens}+F_{tide}}$$
 
 where $i$ denotes wind, density-gradient, or tidal forcing, and $\hat{F_i}$ represents the fraction of the total acceleration contributed by each mechanism. By definition, $\hat{F}{wind} + \hat{F}{dens} + \hat{F}{tide} = 1$, and the triplet $(\hat{F}{wind}, \hat{F}{dens}, \hat{F}{tide})$ uniquely determines the position of a system within the ternary base of the prism (Figure 1b). Each forcing scale is computed from the dynamical formulation, ensuring dimensional consistency prior to normalization. This normalization does not imply equivalence in the absolute strength of forcing among different systems. Instead, it quantifies the relative dynamical importance of each mechanism within an individual basin.
 
+To counterbalance or modify the forcings, the relative importance of the two modifiers processes, Coriolis acceleration and vertical friction, is represented by the vertical Ekman number, $Ek$, also interpreted as a dynamical depth, as: $Ek=\frac{A_Z}{fH^2}$.
+
+The Ekman number indicates whether frictional effects extend throughout the water column $(Ek \gg 1)$ or confined to a fraction of it $(Ek \ll 1)$. Together, these non-dimensional parameters provide a systematic framework to evaluate the relative importance of forcing mechanisms in semi-enclosed basins. $Fr_0^2$ indicates whether tidal stresses dominate over density-driven exchange, We measures the capacity of wind stress to modify or dominate gravitational circulation, and $Sr$ quantifies whether wind stress exceeds tidal forcing. Combined with $Ek$, these parameters provide a compact description of the dynamical regime controlling residual circulation.
+
+* ## Tetrahedral Representation
+
+When remote forcing becomes comparable to wind, tidal, or density-driven forcing, the three-vertex prism representation (Figure 1) becomes incomplete. In these situations, the dynamical framework can be further generalized from a triangular prism to a tetrahedral geometry.
+
+In the tetrahedral configuration, each vertex represents the asymptotic dominance of one forcing mechanism: wind stress, tidal stresses, density gradients, and remote pressure gradients ($g\frac{\Delta\eta_R}{L_R}$). At a vertex, for example, a single mechanism accounts for the total forcing and the remaining three contributions are negligible. Interior locations, i.e., away from the vertices, represent regimes in which all four forcings contribute dynamically in different proportions. The edges of the tetrahedron correspond to limiting two-forcing regimes, where the influence of the other two mechanisms is negligible. Along these edges, competitions between the dominant processes can be quantified using non-dimensional parameters that compare their characteristic forcing scale. The edges associated with wind-density, wind-tide, and tide-density interactions correspond to the previously defined $We$, $Sr$, and $Fr_0^2$, respectively. Introduction of remote pressure gradients adds three pairwise comparisons, resulting in three new non-dimensional parameters.
+
+Because the tetrahedron already represents the partitioning among four forcing components, the vertical Ekman dimension used in the prism representation is incorporated through color coding or shading. Individual realizations are colored according to the value of ${log}_{10}{(Ek)}$, allowing the influence of frictional and rotational effects to be visualized without introducing an additional spatial dimension. This approach preserves the interpretation of the $Ek$ as a modifier of circulation while enabling simultaneous comparisons of the four dominant forcings mechanisms.
+
+## Key points
+* Unified framework synthesizes estuarine and coastal dynamics across semi-enclosed basins.
+* Triangular prism and tetrahedron classify competing wind, tidal, density, and remote forcing.
+* Ekman number incorporates frictional and rotational effects into basin classification.
+
+## Data Availability
+Routines used to implement the unified dynamical framework, including its triangular prism and tetrahedral representations, have been developed in both MATLAB and Python. These scripts enable researchers to reproduce the results presented in this study and to apply the framework to other semi-enclosed basins using system-specific parameters. The complete set of codes is available here or through Figshare [https://figshare.com/s/ba37095f9f8d9c268c39]
 
 
-
-
-
-
-
-The framework introduces two complementary geometric representations:
-
-* **Triangular Prism (PRISM) → for local forcings only**
-* **Tetrahedral Diagram → for local + remote forcings**
-
-These tools allow a **physically consistent, multi-dimensional classification** of estuarine and coastal systems based on the relative contribution of:
-
-* Wind stress
-* Tidal forcing
-* Density (buoyancy) gradients
-* Remote pressure gradients (shelf forcing)
-
-## Scientific Background
-Residual circulation in semi-enclosed basins arises from the interaction of multiple forcing mechanisms. Traditional frameworks have classified semi-enclosed basin using parameter spaces that compare competing pairs of processes, thereby limiting their generality in systems influenced simultaneously by multiple drivers.
-
-This framework overcomes that limitation by:
-
-* Representing multiple **forcings simultaneously in a unified geometric space**
-* Using **non-dimensional number** to quantify the competition among forcings
-* Providing a **consistent basis for comparison across different basins**
-
-## Governing Dynamics
-The framework is based on the tidally averaged along-basin momentum balance:
-<img width="567" height="127" alt="image" src="https://github.com/user-attachments/assets/07c768bb-d82a-4ed5-bda3-6219db1843dc" />
-</p>
-
-* **Drivers:**
-    * Barotropic pressure gradient (including remote forcing)
-    * Baroclinic pressure gradient (density-driven)
-    * Tidal stresses
-* **Modifiers:**
-    * Coriolis acceleration
-    * Vertical friction
-
-## Non-Dimensional Parameters
-
-The relative importance of forcing mechanisms is quantified using:
-
-* Wedderburn Number (We) → wind vs density
-* Stress Number (Sr) → wind vs tide
-* Densimetric Tidal Froude Number (Fr₀²) → tide vs density
-* Ekman Number (Ek) → friction vs rotation
-
-For the tetrahedral framework:
-
-* Remote Wind Stress Number (Sr_RW)
-* Remote Pressure Number (Rp)
-* Remote Tidal Stress Number (Sr_RT)
-
-## Triangular Prism
-### Description
-The PRISM representation visualizes the balance between three primary forcings:
-* Wind
-* Density
-* Tides
-
-in a **ternary diagram extended vertically by the Ekman number.**
-
-### Key Features
-* Base: **Ternary forcing space**
-* Vertical axis: **Ekman number (dynamical depth)**
-* Each point represents a **state of the system**
-* Clouds of points represent **spatiotemporal variability**
-
-### Interpretation
-* Vertices → dominance of a single forcing
-* Edges → two-forcing balance
-* Interior → mixed regimes
-
-## Tetrahedral Framework
-### Description
-The tetrahedral representation extends the PRISM framework by including:
-* Remote pressure gradients as a fourth forcing
-
-### Key Features
-* Four vertices:
-    * Wind
-    * Density
-    * Tide
-    * Remote forcing
-* Interior → full multi-forcing interaction
-* **Ekman number represented by color shading**
-
-### Interpretation
-* Captures **shelf-estuary interactions**
-* Enables classification of systems influenced by **external ocean dynamics**
-
-### What This Repository Does
-This repository provides tools to:
-
-* Compute forcing magnitudes from physical inputs
-* Calculate non-dimensional parameters
-* Normalize forcing contributions
-* Generate:
-    * 3D **triangular prism plots**
-    * 3D **tetrahedral diagrams**
-* Visualize:
-    * Dominant forcing regimes
-    * Transitions between regimes
-    * Variability as point clouds
-
-### Inputs
-**Common Inputs (PRISM & TETRAHEDRON)**
-* Tidal velocity amplitude
-* Tidal period
-* Surface & bottom salinity
-* Mean depth
-* Wind speed
-* Salt intrusion length
-* Latitude
-* Eddy viscosity
-  
-**Additional (Tetrahedron only)**
-* Remote sea-level variation
-* Remote length scale
-
-### Outputs
-* 3D visualizations (prism or tetrahedron)
-* Structure containing:
-    * Forcing magnitudes
-    * Non-dimensional parameters
-    * Log-scaled values
-    * Normalized forcing contributions (%)
