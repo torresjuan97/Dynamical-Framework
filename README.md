@@ -27,7 +27,7 @@ Wind stress does not appear explicitly in the eaution because it enters through 
 The unified prism framework provides a geometric representation of the relative dominance of the three primary forcings in semi-enclosed basins: density gradients, tidal stress, and wind stress. The horizontal base of the prism is formulated in ternary coordinates (Figure 1b), in which each vertex (or corner) represents the asymptotic dominance of one forcing. At a vertex, one single mechanism accounts for the total dynamic forcing (100%), while the other two contributions are negligible. Interior locations represent regimes in which the three forcings coexist in different proportions. Shaded regions extending from each vertex indicate one-forcing dominance (80%) regions.
 </p>
 
-<img width="1071" height="229" alt="image" src="https://github.com/user-attachments/assets/590cc9ee-b8eb-4ef0-bb08-f47ad5fa1f56" />
+<img width="990" height="400" alt="image" src="https://github.com/user-attachments/assets/d48e43c4-f1dc-4eb7-9472-af32a9a204bb" />
 
 </p>
 <p align="justify">
