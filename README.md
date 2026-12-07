@@ -13,11 +13,11 @@ Residual circulation in semi-enclosed basins results from the interaction betwee
 </p>
 
 <p align="center">
-<img width="567" height="127" alt="image" src="https://github.com/user-attachments/assets/07c768bb-d82a-4ed5-bda3-6219db1843dc" />
+<img width="567" height="127" alt="image" src="https://github.com/user-attachments/assets/b96d0800-929d-4395-ba1d-4481e8c56e94" />
 </p>
 
 <p align="justify">
-The overbar denotes tidal averaging. In this formulation, $g$ is gravitational acceleration, $\eta$ is free-surface elevation, and $\rho _0$ is a reference water density. $H$ denotes depth, and $\rho$ is variable water density; $f$ is the Coriolis parameter, and $A_Z$ is the vertical eddy viscosity. The variables $u$ and $v$ represent along- and cross-basin velocities, respectively. The vertical coordinate $z$ is positive upward.The equation separates terms that drive residual circulation (left-hand side) and terms that modify it (right-hand side).
+The overbar denotes tidal averaging. In this formulation, $g$ is gravitational acceleration, $\eta$ is free-surface elevation, and $\rho _0$ is a reference water density. $H$ denotes depth, and $\rho$ is variable water density; $f$ is the Coriolis parameter, and $A_Z$ is the vertical eddy viscosity. The variables $u$, $v$, and $w$ represent along-basin, cross-basin, and vertical velocities, respectively. The vertical coordinate $z$ is positive upward.The equation separates terms that drive residual circulation (left-hand side) and terms that modify it (right-hand side).
 
 Wind stress does not appear explicitly in the eaution because it enters through the surface boundary condition. Wind introduces horizontal momentum at the surface, which is transmitted vertically through friction.
 </p>
