@@ -74,6 +74,6 @@ Because the tetrahedron already represents the partitioning among four forcing c
 
 ## Data Availability
 <p align="justify">
-Routines used to implement the unified dynamical framework, including its triangular prism and tetrahedral representations, have been developed in both MATLAB and Python. These scripts enable researchers to reproduce the results presented in this study and to apply the framework to other semi-enclosed basins using system-specific parameters. The complete set of codes is available through Figshare [[https://figshare.com/s/ba37095f9f8d9c268c39](https://doi.org/10.6084/m9.figshare.32002473)]
+Routines used to implement the unified dynamical framework, including its triangular prism and tetrahedral representations, have been developed in both MATLAB and Python. These scripts enable researchers to reproduce the results presented in this study and to apply the framework to other semi-enclosed basins using system-specific parameters. The complete set of codes is available through Figshare [https://doi.org/10.6084/m9.figshare.32002473]
 </p>
 
