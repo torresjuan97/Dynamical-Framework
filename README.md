@@ -67,9 +67,10 @@ Because the tetrahedron already represents the partitioning among four forcing c
 </p>
 
 ## Key points
-* Unified framework synthesizes estuarine and coastal dynamics across semi-enclosed basins.
-* Triangular prism and tetrahedron classify competing wind, tidal, density, and remote forcing.
-* Ekman number incorporates frictional and rotational effects into basin classification.
+* The unified framework synthesizes hydrodynamics across semi-enclosed basins.
+* Triangular prism and tetrahedron geometries classify competing wind, tidal, density, and remote forcing.
+* Stress divergence (friction) and Earth’s rotation are also considered in both geometries.
+ 
 
 ## Data Availability
 <p align="justify">
