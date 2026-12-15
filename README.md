@@ -55,7 +55,7 @@ The Ekman number indicates whether frictional effects extend throughout the wate
 When remote forcing becomes comparable to wind, tidal, or density-driven forcing, the three-vertex prism representation (Figure 1) becomes incomplete. In these situations, the dynamical framework can be further generalized from a triangular prism to a tetrahedral geometry.
 </p>
 
-<img width="1688" height="1051" alt="image" src="https://github.com/user-attachments/assets/28af8eda-97af-4280-ab63-560d58123589" />
+<img width="2197" height="1395" alt="image" src="https://github.com/user-attachments/assets/6bef31d1-4b24-4ab4-b13a-39870241d324" />
 </p>
 <p align="justify">
    <strong>Figure 3.</strong> Variability of semi-enclosed basin dynamics within a unified tetrahedral representation with four forcings. a) Conceptual basin classes defined by the parameter ranges listed in Table S1, complemented by Table S3. b) Application to representative natural systems: i) Guafo Mouth (Ross et al., 2025), ii) Frenchman Bay (Bailey et al., 2025), iii) Mobile Bay, and iv) Tampa Bay (Valle-Levinson, 2021). Colored clouds represent ensembles generated from 1,000 parameter combinations, illustrating the range of dynamical states expected within each class or system. Stars denote mean conditions. c) Example for Frenchman Bay highlighting how Ekman number ($Ek$) is represented in the tetrahedral space. Individual realizations and their convex hull envelope colored according to ${log}_{10}{(Ek)}$, as indicated by the colorbar. The inset legend lists logarithmic values of the governing non-dimensional parameters.
